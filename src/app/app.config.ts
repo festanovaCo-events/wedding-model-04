@@ -51,7 +51,7 @@ export const appConfig: ApplicationConfig = {
     },
     provideToastr({
       timeOut: 5000,
-      positionClass: 'toast-top-right',
+      positionClass: 'toast-bottom-right',
       preventDuplicates: true,
       closeButton: true,
       progressBar: true,
