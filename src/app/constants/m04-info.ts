@@ -97,6 +97,25 @@ export const MODEL_04_INFO = {
     text: 'Agradecemos que confirmes tu asistencia antes del',
     deadline: WEDDING_INFO.confirmation.deadlineShort,
     confirmButtonText: 'Confírmanos',
+    responded: {
+      confirmed: {
+        kicker: 'Gracias',
+        title: 'Ya confirmaste tu asistencia',
+        text: 'Estamos emocionados de celebrar contigo este día especial.',
+        guestsLabel: 'Invitados confirmados',
+      },
+      declined: {
+        kicker: 'Respuesta recibida',
+        title: 'Has confirmado que no asistirás',
+        text: 'Lamentamos que no puedas acompañarnos. ¡Esperamos verte en otra ocasión especial!',
+      },
+      error: {
+        kicker: 'Aviso',
+        title: 'Algo salió mal',
+        text: 'No pudimos cargar tu información de invitación en este momento.',
+        hint: 'Intenta recargar la página o contacta al organizador del evento.',
+      },
+    },
   },
 
   confirmationGuide: {

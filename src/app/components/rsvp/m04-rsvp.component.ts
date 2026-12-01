@@ -10,13 +10,13 @@ import { ConfirmationModalHostComponent } from '../../shared/components/confirma
 import { ConfirmationStatusComponent } from '../../shared/components/confirmations/confirmation-status/confirmation-status.component';
 import { DeclinedStatusComponent } from '../../shared/components/confirmations/declined-status/declined-status.component';
 import { ErrorStatusComponent } from '../../shared/components/confirmations/error-status/error-status.component';
-import { InvitationStateService } from '../../shared/services/invitation-state.service';
-import { ModalFlowService } from '../../shared/services/modal-flow.service';
 import {
   hasResponded,
   invitationStatusView,
 } from '../../shared/interfaces/invitation.interface';
 import type { RsvpView } from '../../shared/interfaces/rsvp-view.interface';
+import { InvitationStateService } from '../../shared/services/invitation-state.service';
+import { ModalFlowService } from '../../shared/services/modal-flow.service';
 
 @Component({
   selector: 'app-m04-rsvp',
