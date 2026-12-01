@@ -1315,3 +1315,100 @@ html:has(.m04-page) app-footer > footer {
     transition: none;
   }
 }
+
+/* ---------- Vista de invitación expirada ---------- */
+
+app-wedding-expired-page {
+  font-family: 'Montserrat', 'Open Sans', sans-serif;
+}
+
+app-wedding-expired-page .font-cookie {
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+app-wedding-expired-page h1 {
+  font-size: 1.7rem;
+}
+
+app-wedding-expired-page h2,
+app-wedding-expired-page app-expired-banner .font-cookie {
+  font-size: 1.15rem;
+}
+
+app-wedding-expired-page app-invitation-card .font-cookie {
+  font-size: 0.92rem;
+  line-height: 1.25;
+}
+
+app-wedding-expired-page header > p.uppercase {
+  font-family: 'Montserrat', 'Open Sans', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+}
+
+app-wedding-expired-page .text-sm {
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+app-wedding-expired-page .text-xs {
+  font-size: 0.68rem;
+  line-height: 1.55;
+}
+
+@media (min-width: 768px) {
+  app-wedding-expired-page h1 {
+    font-size: 2rem;
+  }
+
+  app-wedding-expired-page h2,
+  app-wedding-expired-page app-expired-banner .font-cookie {
+    font-size: 1.35rem;
+  }
+
+  app-wedding-expired-page app-invitation-card .font-cookie {
+    font-size: 1.05rem;
+  }
+
+  app-wedding-expired-page header > p.uppercase {
+    font-size: 0.72rem;
+  }
+
+  app-wedding-expired-page .text-sm {
+    font-size: 0.9rem;
+  }
+
+  app-wedding-expired-page .text-xs {
+    font-size: 0.74rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  app-wedding-expired-page h1 {
+    font-size: 2.25rem;
+  }
+
+  app-wedding-expired-page h2,
+  app-wedding-expired-page app-expired-banner .font-cookie {
+    font-size: 1.5rem;
+  }
+
+  app-wedding-expired-page app-invitation-card .font-cookie {
+    font-size: 1.15rem;
+  }
+
+  app-wedding-expired-page header > p.uppercase {
+    font-size: 0.76rem;
+  }
+
+  app-wedding-expired-page .text-sm {
+    font-size: 0.98rem;
+  }
+
+  app-wedding-expired-page .text-xs {
+    font-size: 0.8rem;
+  }
+}
