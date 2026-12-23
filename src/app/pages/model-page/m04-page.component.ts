@@ -20,7 +20,7 @@ import {
 } from '../../shared/interfaces/invitation.interface';
 import { shouldShowExpiredInvitationPage } from '../../shared/utils/confirmation-deadline';
 import { APP_ROUTES, PREVIEW_QUERY_PARAM, PREVIEW_QUERY_VALUE, TOKEN_QUERY_PARAM } from '../../shared/constants/navigation/app-routes.constant';
-import { MODEL_04_INFO } from '../../constants/m04-info';
+import { MODEL_04_INFO } from '../../constants/copy/m04.constant';
 
 @Component({
   selector: 'app-m04-page',

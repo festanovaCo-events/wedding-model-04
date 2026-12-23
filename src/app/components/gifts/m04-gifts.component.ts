@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { HugeiconsIconComponent } from '@hugeicons/angular';
 import { GiftIcon, Mail01Icon } from '@hugeicons/core-free-icons';
-import { MODEL_04_INFO } from '../../constants/m04-info';
+import { MODEL_04_INFO } from '../../constants/copy/m04.constant';
 
 @Component({
   selector: 'app-m04-gifts',

@@ -1,42 +1,42 @@
 <section class="m04-hero">
   <div class="m04-hero__intro">
-    <img class="m04-floral m04-floral--tl" [src]="info.floralTl" alt="" aria-hidden="true" />
+    <img class="m04-floral m04-floral--tl" [src]="assets.floralTl" alt="" aria-hidden="true" />
 
     <blockquote class="m04-hero__quote">
-      <p>“{{ info.quote }}”</p>
-      <cite>{{ info.quoteReference }}</cite>
+      <p>“{{ identity.hero.quote }}”</p>
+      <cite>{{ identity.hero.quoteReference }}</cite>
     </blockquote>
 
-    <div class="m04-hero__monogram" [attr.aria-label]="info.monogram">
-      <span class="m04-hero__monogram-letter">{{ info.husbandInitial }}</span>
+    <div class="m04-hero__monogram" [attr.aria-label]="identity.hero.monogram">
+      <span class="m04-hero__monogram-letter">{{ identity.hero.husbandInitial }}</span>
       <span class="m04-hero__monogram-sep" aria-hidden="true"></span>
-      <span class="m04-hero__monogram-letter">{{ info.wifeInitial }}</span>
+      <span class="m04-hero__monogram-letter">{{ identity.hero.wifeInitial }}</span>
     </div>
 
-    <p class="m04-hero__kicker">{{ info.kicker }}</p>
+    <p class="m04-hero__kicker">{{ info.hero.kicker }}</p>
   </div>
 
   <div class="m04-hero__photo-bleed m04-torn m04-torn--photo m04-torn--top m04-torn--bottom">
     <div class="m04-torn__shadow" aria-hidden="true"></div>
     <figure class="m04-torn__content">
-      <img [src]="info.photo" [alt]="info.photoAlt" />
+      <img [src]="assets.images.hero" [alt]="identity.hero.photoAlt" />
     </figure>
   </div>
 
   <div class="m04-hero__details">
     <div class="m04-hero__parents">
-      <p class="m04-hero__parents-intro">{{ info.parents.intro }}</p>
+      <p class="m04-hero__parents-intro">{{ identity.hero.parents.intro }}</p>
 
       <div class="m04-hero__parents-block">
-        <p class="m04-hero__parents-label">{{ info.parents.bride.label }}</p>
-        @for (name of info.parents.bride.names; track name) {
+        <p class="m04-hero__parents-label">{{ identity.hero.parents.bride.label }}</p>
+        @for (name of identity.hero.parents.bride.names; track name) {
           <p class="m04-hero__parents-name">{{ name }}</p>
         }
       </div>
 
       <div class="m04-hero__parents-block">
-        <p class="m04-hero__parents-label">{{ info.parents.groom.label }}</p>
-        @for (name of info.parents.groom.names; track name) {
+        <p class="m04-hero__parents-label">{{ identity.hero.parents.groom.label }}</p>
+        @for (name of identity.hero.parents.groom.names; track name) {
           <p class="m04-hero__parents-name">{{ name }}</p>
         }
       </div>
@@ -45,37 +45,37 @@
     <div class="m04-hero__announce">
       <img
         class="m04-floral m04-floral--names-left"
-        [src]="info.floralNamesLeft"
+        [src]="assets.floralNamesSide"
         alt=""
         aria-hidden="true"
       />
       <img
         class="m04-floral m04-floral--names-right"
-        [src]="info.floralNamesRight"
+        [src]="assets.floralNamesSide"
         alt=""
         aria-hidden="true"
       />
-      <p class="m04-hero__nosotros">{{ info.parents.nosotros }}</p>
+      <p class="m04-hero__nosotros">{{ identity.hero.parents.nosotros }}</p>
       <h1 class="m04-hero__names">
-        <span class="m04-hero__name m04-hero__name--husband">{{ info.husbandName }}</span>
+        <span class="m04-hero__name m04-hero__name--husband">{{ identity.hero.husbandName }}</span>
         <span class="m04-hero__amp" aria-hidden="true">&</span>
-        <span class="m04-hero__name m04-hero__name--wife">{{ info.wifeName }}</span>
+        <span class="m04-hero__name m04-hero__name--wife">{{ identity.hero.wifeName }}</span>
       </h1>
-      <p class="m04-hero__invite">{{ info.parents.inviteHonor }}</p>
+      <p class="m04-hero__invite">{{ identity.hero.parents.inviteHonor }}</p>
     </div>
 
-    <div class="m04-hero__datecard" [attr.aria-label]="info.date">
-      <p class="m04-hero__datecard-month">{{ info.dateParts.month }}</p>
+    <div class="m04-hero__datecard" [attr.aria-label]="identity.hero.date">
+      <p class="m04-hero__datecard-month">{{ identity.hero.dateParts.month }}</p>
       <div class="m04-hero__datecard-row">
         <div class="m04-hero__datecard-side">
           <span class="m04-hero__datecard-rule" aria-hidden="true"></span>
-          <span class="m04-hero__datecard-weekday">{{ info.dateParts.dayOfWeek }}</span>
+          <span class="m04-hero__datecard-weekday">{{ identity.hero.dateParts.dayOfWeek }}</span>
           <span class="m04-hero__datecard-rule" aria-hidden="true"></span>
         </div>
-        <span class="m04-hero__datecard-day">{{ info.dateParts.day }}</span>
+        <span class="m04-hero__datecard-day">{{ identity.hero.dateParts.day }}</span>
         <div class="m04-hero__datecard-side">
           <span class="m04-hero__datecard-rule" aria-hidden="true"></span>
-          <span class="m04-hero__datecard-year">{{ info.dateParts.year }}</span>
+          <span class="m04-hero__datecard-year">{{ identity.hero.dateParts.year }}</span>
           <span class="m04-hero__datecard-rule" aria-hidden="true"></span>
         </div>
       </div>

@@ -5,7 +5,8 @@ import { combineLatest, Observable } from 'rxjs';
 import { filter, map } from 'rxjs/operators';
 import { HugeiconsIconComponent } from '@hugeicons/angular';
 import { Calendar03Icon } from '@hugeicons/core-free-icons';
-import { MODEL_04_INFO } from '../../constants/m04-info';
+import { MODEL_04_INFO } from '../../constants/copy/m04.constant';
+import { MODEL_04_IDENTITY } from '../../constants/identity/m04.constant';
 import { ConfirmationModalHostComponent } from '../../shared/components/confirmations/confirmation-modal-host.component';
 import { ConfirmationStatusComponent } from '../../shared/components/confirmations/confirmation-status/confirmation-status.component';
 import { DeclinedStatusComponent } from '../../shared/components/confirmations/declined-status/declined-status.component';
@@ -33,6 +34,7 @@ import { ModalFlowService } from '../../shared/services/modal-flow.service';
 })
 export class M04RsvpComponent implements OnInit {
   readonly info = MODEL_04_INFO.rsvp;
+  readonly deadline = MODEL_04_IDENTITY.rsvp.deadline;
   readonly CalendarIcon = Calendar03Icon;
   readonly view$: Observable<RsvpView>;
 
