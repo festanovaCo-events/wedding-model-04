@@ -1,4 +1,4 @@
-import { WEDDING_INFO } from '../shared/constants/wedding-info';
+import { WEDDING_INFO } from '../shared/constants/identity/wedding.constant';
 import { ACTIVE_THEME } from '../shared/themes/active-theme';
 
 export type Model04TimelineIcon =
