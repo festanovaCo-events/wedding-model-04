@@ -9,9 +9,8 @@ import {
 } from '@angular/animations';
 import { ENTRANCE_COPY } from '../../../../constants/copy/entrance.constant';
 import { WEDDING_INFO } from '../../../../constants/identity/wedding.constant';
-
-type LetterPhase = 'sealed' | 'open';
-type NudgeState = 'idle' | 'shake';
+import type { LetterPhase } from '../../../../interfaces/letter-phase';
+import type { NudgeState } from '../../../../interfaces/nudge-state';
 
 @Component({
   selector: 'app-entrance-letter',

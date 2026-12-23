@@ -8,16 +8,10 @@ import { CONFIRMATION_COPY } from '../../../constants/copy/confirmation.constant
 import { GUEST_STEP_DELAY_MS } from '../../../constants/timing/ui-timing.constant';
 import { INVITATION_MESSAGES } from '../../../constants/copy/invitation-messages.constant';
 import { GuestList } from '../../../domain/guest-list';
+import { ConfirmationStep } from '../../../interfaces/confirmation-step';
 import { InvitationInfoResponse } from '../../../interfaces/invitation.interface';
 import { InvitationStateService } from '../../../services/invitation-state.service';
 import { ConfirmAlertComponent } from '../../common/confirm-alert/confirm-alert.component';
-
-type ConfirmationStep =
-  | 'confirmation'
-  | 'loading'
-  | 'guests'
-  | 'decline-confirmation'
-  | 'partial-quotas-confirmation';
 
 @Component({
   selector: 'app-content-confirmation-modal',
