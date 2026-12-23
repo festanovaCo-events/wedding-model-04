@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { MODEL_04_INFO } from '../../../../constants/m04-info';
+import { CONFIRMATION_COPY } from '../../../constants/copy/confirmation.constant';
 
 @Component({
   selector: 'app-error-status',
@@ -7,5 +7,5 @@ import { MODEL_04_INFO } from '../../../../constants/m04-info';
   templateUrl: './error-status.component.html',
 })
 export class ErrorStatusComponent {
-  readonly content = MODEL_04_INFO.rsvp.responded.error;
+  readonly copy = CONFIRMATION_COPY;
 }
