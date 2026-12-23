@@ -4,6 +4,7 @@ import { FormsModule } from '@angular/forms';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { ToastrService } from 'ngx-toastr';
 import { filter } from 'rxjs/operators';
+import { GUEST_STEP_DELAY_MS } from '../../../constants/timing/ui-timing.constant';
 import { INVITATION_MESSAGES } from '../../../constants/invitation-messages';
 import { GuestList } from '../../../domain/guest-list';
 import { InvitationInfoResponse } from '../../../interfaces/invitation.interface';
@@ -16,8 +17,6 @@ type ConfirmationStep =
   | 'guests'
   | 'decline-confirmation'
   | 'partial-quotas-confirmation';
-
-const GUEST_STEP_DELAY_MS = 1500;
 
 @Component({
   selector: 'app-content-confirmation-modal',
