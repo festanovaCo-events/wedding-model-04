@@ -1,6 +1,8 @@
 import { Component } from '@angular/core';
 import { HugeiconsIconComponent } from '@hugeicons/angular';
-import { Dress01Icon, DrinkIcon, Suit01Icon } from '@hugeicons/core-free-icons';
+import Dress01Icon from '@hugeicons/core-free-icons/Dress01Icon';
+import DrinkIcon from '@hugeicons/core-free-icons/DrinkIcon';
+import Suit01Icon from '@hugeicons/core-free-icons/Suit01Icon';
 import { MODEL_04_ASSETS } from '../../constants/assets/m04.constant';
 import { MODEL_04_INFO } from '../../constants/copy/m04.constant';
 import { MODEL_04_IDENTITY } from '../../constants/identity/m04.constant';

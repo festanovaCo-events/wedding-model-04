@@ -1,11 +1,9 @@
 import heart from 'assets/generated/active/animations/heart.json';
-import heartPulse from 'assets/generated/active/animations/heart_pulse.json';
 import music from 'assets/generated/active/animations/music.json';
 import { ThemeAnimations, ThemeAssets } from './theme.types';
 
 export const BASE_THEME_ANIMATIONS: ThemeAnimations = {
   heart,
-  heartPulse,
   music,
 };
 

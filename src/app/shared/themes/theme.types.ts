@@ -27,7 +27,6 @@ export interface ThemeAssets {
 
 export interface ThemeAnimations {
   heart: object;
-  heartPulse: object;
   music: object;
 }
 

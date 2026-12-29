@@ -24,7 +24,6 @@ html:has(.m04-page) app-footer {
   --m04-terracotta: #b05e3c;
   --m04-ink: #3d2e26;
   --m04-muted: #8a7a6e;
-  --m04-gold: #c4a574;
   /* Papel rasgado (misma técnica que wedding-model-02). */
   --m04-torn-shadow-offset-x: -2px;
   --m04-torn-shadow-offset-y: 2px;
@@ -112,10 +111,6 @@ html:has(.m04-page) app-footer > footer {
   line-height: 1.3;
 }
 
-.m04-section-title--light {
-  color: #fffaf5;
-}
-
 .m04-btn {
   display: inline-flex;
   align-items: center;
@@ -141,25 +136,6 @@ html:has(.m04-page) app-footer > footer {
   transform: translateY(-1px);
 }
 
-.m04-btn--light {
-  background: #fffaf5;
-  color: var(--m04-terracotta);
-  box-shadow: 0 8px 20px rgba(61, 46, 38, 0.12);
-}
-
-.m04-btn--light:hover {
-  background: #fff;
-  color: var(--theme-primary-dark, #8a4a2f);
-}
-
-.m04-rule {
-  display: block;
-  width: 2.5rem;
-  height: 1px;
-  background: var(--m04-gold);
-  opacity: 0.7;
-}
-
 .m04-floral {
   position: absolute;
   width: min(46vw, 200px);
@@ -174,49 +150,6 @@ html:has(.m04-page) app-footer > footer {
   width: min(48vw, 190px);
   transform: translate(-10%, -8%);
   z-index: 3;
-}
-
-.m04-floral--bl {
-  left: 0;
-  bottom: 0;
-  width: min(42vw, 170px);
-  transform: translate(-10%, 8%);
-}
-
-.m04-floral--br {
-  right: 0;
-  bottom: 0;
-  width: min(44vw, 180px);
-  transform: translate(12%, 10%);
-}
-
-.m04-floral--dress {
-  position: relative;
-  display: block;
-  width: min(62vw, 230px);
-  margin: 0 auto 0.5rem;
-  opacity: 0.98;
-}
-
-.m04-floral--gifts-bl {
-  left: 0;
-  bottom: 0;
-  width: min(40vw, 150px);
-  transform: translate(-14%, 12%);
-  opacity: 0.9;
-}
-
-.m04-photo {
-  margin: 0 auto;
-  max-width: 20rem;
-  width: 82%;
-}
-
-.m04-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: cover;
 }
 
 /* Contenedor de foto con borde rasgado (portado de wedding-model-02). */
@@ -1128,15 +1061,6 @@ html:has(.m04-page) app-footer > footer {
   color: var(--m04-muted);
 }
 
-.m04-btn--contact {
-  margin-top: 0;
-  min-width: 12.5rem;
-  border-radius: 0.7rem;
-  text-decoration: underline;
-  text-underline-offset: 0.18em;
-  box-shadow: 0 6px 16px rgba(176, 94, 60, 0.2);
-}
-
 /* ——— Closing ——— */
 .m04-closing {
   position: relative;
@@ -1199,10 +1123,6 @@ html:has(.m04-page) app-footer > footer {
 @media (max-width: 380px) {
   .m04-section-title {
     letter-spacing: 0.09em;
-  }
-
-  .m04-floral--dress {
-    width: min(52vw, 190px);
   }
 
   .m04-floral--names-left,
@@ -1278,12 +1198,6 @@ html:has(.m04-page) app-footer > footer {
 
   .m04-events__title {
     letter-spacing: 0.09em;
-  }
-
-  .m04-btn--contact {
-    min-width: 0;
-    width: 100%;
-    max-width: 16rem;
   }
 
   .m04-closing__message {

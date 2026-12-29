@@ -17,7 +17,6 @@ export const MODEL_04_IDENTITY = {
     quote: WEDDING_INFO.quote.text,
     quoteReference: WEDDING_INFO.quote.reference,
     monogram: WEDDING_INFO.couple.monogram,
-    title: WEDDING_INFO.couple.fullName,
     husbandName: WEDDING_INFO.couple.husbandName,
     wifeName: WEDDING_INFO.couple.wifeName,
     date: WEDDING_INFO.dates.displayDate,

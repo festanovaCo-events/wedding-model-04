@@ -1,7 +1,7 @@
 import { WEDDING_INFO } from '../constants/identity/wedding.constant';
 import { InvitationStatus } from '../interfaces/invitation.interface';
 
-export function isConfirmationDeadlinePassed(
+function isConfirmationDeadlinePassed(
   referenceDate: Date = new Date(),
 ): boolean {
   return (

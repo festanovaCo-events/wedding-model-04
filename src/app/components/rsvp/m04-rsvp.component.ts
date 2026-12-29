@@ -4,7 +4,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { combineLatest, Observable } from 'rxjs';
 import { filter, map } from 'rxjs/operators';
 import { HugeiconsIconComponent } from '@hugeicons/angular';
-import { Calendar03Icon } from '@hugeicons/core-free-icons';
+import Calendar03Icon from '@hugeicons/core-free-icons/Calendar03Icon';
 import { MODEL_04_INFO } from '../../constants/copy/m04.constant';
 import { MODEL_04_IDENTITY } from '../../constants/identity/m04.constant';
 import { ConfirmationModalHostComponent } from '../../shared/components/confirmations/confirmation-modal-host.component';
