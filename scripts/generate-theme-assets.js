@@ -5,7 +5,6 @@ const DEFAULT_SVG_FILES = ['images/decoration.svg'];
 
 const DEFAULT_LOTTIE_FILES = [
   'animations/heart.json',
-  'animations/heart_pulse.json',
   'animations/music.json',
 ];
 
